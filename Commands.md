@@ -1,9 +1,7 @@
 ## List of Commands
-**up**
-Moves player character up one tile if possible
-**down**
-Moves player character down one tile if possible
-**right**
-Moves player character right one tile if possible
-**left**
-Moves player character left one tile if possible
+Commands | Description
+---------|------------
+**up** | Moves player character up one tile
+**down** | Moves player character down one tile
+**right** | Moves player character right one tile
+**left** | Moves player character left one tile
