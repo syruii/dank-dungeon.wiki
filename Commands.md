@@ -1,3 +1,5 @@
+Commands are inputted into the terminal to specify what you want to do.
+
 ## List of Commands
 Commands | Description
 ---------|------------
