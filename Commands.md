@@ -8,5 +8,6 @@ down | Moves player character down one tile
 right | Moves player character right one tile
 left | Moves player character left one tile
 kill | Commits sudoku
+attack | Attempts to attack an adjacent tile
 descend | Attempts to descend to the next floor
 wait | Bide your time and pass a turn
