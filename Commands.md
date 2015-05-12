@@ -7,3 +7,6 @@ up | Moves player character up one tile
 down | Moves player character down one tile
 right | Moves player character right one tile
 left | Moves player character left one tile
+kill | Commits sudoku
+descend | Attempts to descend to the next floor
+wait | Bide your time and wait for an opportunity
