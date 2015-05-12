@@ -9,4 +9,4 @@ right | Moves player character right one tile
 left | Moves player character left one tile
 kill | Commits sudoku
 descend | Attempts to descend to the next floor
-wait | Bide your time and wait for an opportunity
+wait | Bide your time and pass a turn
